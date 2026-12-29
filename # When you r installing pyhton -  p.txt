@@ -1,0 +1,54 @@
+# When you r installing pyhton - > pip with it ( on install it will automatically get installed)
+
+pip is a package manager
+
+pip install
+
+# Project setup - >
+
+for a new project
+virtual environment
+
+  Commands:
+	a) create a virtual environment
+
+	python -m venv your_env_name
+	python -m venv vimal
+
+b) activate the virtual environment
+
+
+virtual_env_name\Scripts\activate
+
+C) you can just install all the requirements in this, in this virtual env -> activate it install requirements, use it - > deactivate
+
+pip install -r requirements.txt
+
+==============================\
+
+go to extensions in vscode
+
+install python extension
+install jupyter ( by Microsoft ) extension
+
+click ctrl + shift + p -> command pallet will open
+
+search jupyter: crate a new notebook
+
+on the top right corner ( select kernel )
+
+select kernael -> python extension -> your activated virtual environment
+
+!!!!
+
+
+Main-
+
+after installing anaconda and run these comandas on anaconda promt:
+
+conda init cmd.exe
+conda init powershell
+
+conda create -p venv python=_version_
+
+conda activate venv\
